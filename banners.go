@@ -5,7 +5,7 @@ import (
 	"image/color"
 	"net/url"
 
-	"github.com/8h9x/elara/internal/fortniteapicom/colors"
+	"github.com/8h9x/fortniteapicom/colors"
 )
 
 type BannerImages struct {
